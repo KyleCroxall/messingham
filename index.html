@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Messingham"><meta name="theme-color" content="#23422f">
+<meta name="description" content="Drive, cycle or walk round the village of Messingham in 3D.">
+<link rel="apple-touch-icon" href="./icon-180.png"><link rel="manifest" href="./app.webmanifest">
+<title>Drive around the village</title><link rel="icon" href="./icon-180.png">
+  <script type="module" crossorigin src="./assets/index-aW_PJn2I.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CSbEpZYR.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="top"><div id="road" aria-live="polite">&nbsp;</div></div>
+<div id="tip"></div>
+<div id="buttons"><button id="b-exit" data-action="exit" title="Get out or get in (E)">Get out</button><button id="b-vehicle" data-action="vehicle" title="Switch vehicle (V)">Yaris</button><button id="b-camera" data-action="camera" title="Switch camera (C)">Third person</button><button id="b-rain" data-action="rain" title="Rain on or off (P)">Rain</button><button id="b-time" data-action="time" title="Day, dusk or night (T)">Dusk</button><button id="b-map" data-action="map" title="Bigger map (M)">Bigger</button><button id="b-reset" data-action="reset" title="Back to the road (R)">Reset</button></div>
+<button id="b-menu" aria-expanded="false" aria-controls="buttons">Menu</button>
+<div id="left"><canvas id="map"></canvas></div>
+<div id="speed"><span id="mph">0</span><small>mph</small></div>
+<div id="help"><b>W A S D</b> or arrows to drive · <b>Space</b> handbrake · <b>E</b> get out, or get in any parked car · <b>Shift</b> run · <b>V</b> car or bike · <b>C</b> camera · <b>P</b> rain · <b>T</b> time of day · <b>R</b> back to road · <b>M</b> bigger map · drag to look round</div>
+<div id="edge">Edge of the map</div>
+<div id="t-steer"><i></i></div><button id="t-exit" data-action="exit">Get out</button><button id="t-stop">Brake</button><button id="t-go">Go</button>
+<div id="credits"></div>
+<button id="lost" hidden>The game ran out of graphics memory.<br><b>Tap to start again</b></button>
+<div id="loading"><div><h1 id="place">&nbsp;</h1><p id="region">&nbsp;</p><div id="track"><div id="bar"></div></div><p id="status"></p></div></div>
+</body>
+</html>
